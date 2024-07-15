@@ -2,6 +2,7 @@
 
 ## API Operation
 
+![image](https://github.com/user-attachments/assets/0bb7800f-8136-4426-a97c-0b3b4188f374)
 
 ```Typescript
 @ApiOperation({
