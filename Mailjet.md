@@ -5,7 +5,7 @@
 
 ```diff
 - If you see this error "Your sending activity is currently suspended", 
-open a ticket with Mailjet support. 
+- open a ticket with Mailjet support. 
 ```
 
 ### 1. Register your own account and set it up
