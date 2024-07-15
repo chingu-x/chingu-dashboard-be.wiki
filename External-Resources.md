@@ -5,8 +5,9 @@
 
 
 ## Prisma
-<img src="icons/important.png" height="14"/> Please read this before making any changes to the schema
-Please read this before making any changes to the schema
+
+> [!IMPORTANT]
+> Please read this before making any changes to the schema
 
 [Prisma Migrate](https://www.prisma.io/docs/orm/prisma-migrate)
 <br/>
