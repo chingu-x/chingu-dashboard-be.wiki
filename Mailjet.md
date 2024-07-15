@@ -16,12 +16,10 @@ Create a new transactional template > Import MJML from file
 <br/>
 ![](images/mailjet-3.png)
 
-<span style="background-color:#a9e9f5;color:black;padding:10px;border-radius:5px">
-    <img src="icons/information-icon.png" height="14"/>
-    The mjml files are in the google drive - Pre-Dashboard Chingu Resources > Email Template Exports
-</span>
-<br/>
-<br/>
+
+> [!NOTE]
+> The mjml files are in the google drive - Pre-Dashboard Chingu Resources > Email Template Exports
+
 
 Using the drag and drop editor
 <br/>
@@ -52,10 +50,8 @@ Note the Template ID, then Save & Publish
 
 Account settings > API Key Management > Generate
 
-<span style="background-color:#a9e9f5;color:black;padding:10px;border-radius:5px">
-    <img src="icons/information-icon.png" height="14"/>
-Feel free to use my account, find the API Keys on clickup
-</span>
+> [!NOTE]
+> Feel free to use my account, find the API Keys on clickup
 
 ```text
 Signup: 5440666
@@ -83,7 +79,5 @@ MJ_APIKEY_PRIVATE=
 
 I use Ethereal - feel free to use something else
 
-<span style="background-color:#a9e9f5;color:black;padding:10px;border-radius:5px">
-    <img src="icons/information-icon.png" height="14"/>
-    email / password on clickup
-</span>
+> [!TIP]
+> email / password on clickup
