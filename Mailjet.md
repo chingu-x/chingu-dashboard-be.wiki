@@ -1,7 +1,5 @@
-+++++++++++++++++++++++++++++++++++++++++ <br/>
-++  <img src="icons/important.png" height="14"/>
-If you see this error "Your sending activity is currently suspended", open a ticket with Mailjet support. <br/>
-+++++++++++++++++++++++++++++++++++++++++++++
+> [!CAUTION]
+> If you see this error "Your sending activity is currently suspended", open a ticket with Mailjet support. 
 
 
 ### 1. Register your own account and set it up
