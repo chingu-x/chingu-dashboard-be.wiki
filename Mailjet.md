@@ -1,6 +1,6 @@
 <span style="color:#debdd2;color:black;padding:10px;border-radius:5px">
     <img src="icons/important.png" height="14"/>
-    If you see this error "Your sending activity is currently suspended", open a ticket with Mailjet support. 
+    <p style="color:#debdd2">If you see this error "Your sending activity is currently suspended", open a ticket with Mailjet support. </p>
 </span>
 
 
