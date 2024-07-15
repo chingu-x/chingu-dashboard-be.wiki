@@ -1,3 +1,18 @@
 <img src="icons/information-icon.png" height="14"/>
 
 <span style="background-color:#a9e9f5;color:black;padding:10px;border-radius:5px"></span>
+
+
+
+======= Important Icon with pink background ===========
+<span style="background-color:#debdd2;color:black;padding:10px;border-radius:5px">
+    <img src="icons/important.png" height="14"/>
+    {content}
+</span>
+
+
+======= Information with light blue background ===============
+<span style="background-color:#a9e9f5;color:black;padding:10px;border-radius:5px">
+    <img src="icons/information-icon.png" height="14"/>
+</span>
+
