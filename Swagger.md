@@ -6,8 +6,8 @@
 
 ```Typescript
 @ApiOperation({
-summary: "Verifies the users email",
-description: "Using a token sent to their email when sign up",
+    summary: "Verifies the users email",
+    description: "Using a token sent to their email when sign up",
 })
 ```
 
