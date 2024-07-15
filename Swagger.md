@@ -12,7 +12,7 @@
 ```
 
 
-In the summary we should add annotations like [Public], [Roles:Admin], [Permissions: OWN_TEAM] e.g. [Public] Verifies the users email
+In the summary we should add annotations like `[Public]`, `[Roles:Admin]`, `[Permissions: OWN_TEAM]` e.g. `[Public]` Verifies the users email
 
 ## API Responses
 
