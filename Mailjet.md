@@ -22,8 +22,9 @@ Create a new transactional template > Import MJML from file
     <img src="icons/information-icon.png" height="14"/>
     The mjml files are in the google drive - Pre-Dashboard Chingu Resources > Email Template Exports
 </span>
-
 <br/>
+<br/>
+
 Using the drag and drop editor
 <br/>
 ![](images/mailjet-4.png)
