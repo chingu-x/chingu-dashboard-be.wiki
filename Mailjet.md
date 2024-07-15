@@ -1,12 +1,8 @@
-<span style="background-color:#debdd2;color:black;padding:10px;border-radius:5px">
+<span style="color:#debdd2;color:black;padding:10px;border-radius:5px">
     <img src="icons/important.png" height="14"/>
     If you see this error "Your sending activity is currently suspended", open a ticket with Mailjet support. 
 </span>
 
-```diff
-- If you see this error "Your sending activity is currently suspended", 
-- open a ticket with Mailjet support. 
-```
 
 ### 1. Register your own account and set it up
 
