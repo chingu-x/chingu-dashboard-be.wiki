@@ -13,7 +13,8 @@ All tests need to cover all the endpoints, and all possible responses. They shou
 <Details>
 <summary>Example: Auth Controller e2e tests</summary>
 
-![](/images/tests-1.png)
+![image](https://github.com/user-attachments/assets/c99d1563-4e73-4c9a-bb73-94095ac69684)
+
 </Details>
 
 
