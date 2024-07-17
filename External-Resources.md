@@ -29,7 +29,7 @@ Try to follow what Prisma and nest.js recommends in their documentations
 <br/>
 [Testing | NestJs](https://docs.nestjs.com/fundamentals/testing)
 <br/>
-(... more in [Testing](Testing.md))
+(... more in [Testing](Tests.md))
 
 ## Reviewing PR
 [How to Review a Pull Request in GitHub the RIGHT Way](https://www.youtube.com/watch?v=lSnbOtw4izI&ab_channel=CoderDave)
