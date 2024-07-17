@@ -35,11 +35,9 @@ sprint 2 start
 
 ![](images/timezone-3.png)
 
-
 sprint 2 ends
 
 ![](images/timezone-4.png)
-
 
 </details>
 
@@ -47,29 +45,15 @@ sprint 2 ends
 <details>
 <summary>Translated to UTC</summary>
 
-Solo project deadline: 24 Jun 06:59 
-<br/>
-Voyage launch: 1 Jul 17:00 (Monday)
-
-Sprint start
-
-1(17:00), 8(05:00), 15, 22, 29, 5
-
-Sprint end
-
-8(04:59), 15, 22, 29, 5, 12
-
-Voyage end
-
-12 Aug (04:59)
-
-Completion certificate
-
-19 Aug 06:59
-
-Voyage showcase
-
-26 Aug 06:59
+|  Event | Date and Time|
+| ------------- | ------------- |
+| Solo project deadline  | 24 Jun 06:59  |
+|  Voyage launch | 1 Jul 17:00 (Monday)  |
+| Sprint start | 1(17:00), 8(05:00), 15, 22, 29, 5 |
+| Sprint end  | 8(04:59), 15, 22, 29, 5, 12  |
+| Voyage end | 12 Aug (04:59) |
+| Completion certificate  | 19 Aug 06:59  |
+| Voyage showcase | 26 Aug 06:59 |
 </details>
 
 
