@@ -1,10 +1,10 @@
-> ![IMPORTANT]
+> [!IMPORTANT]
 > Tests will need to be updated / added when you update/create a new endpoint
 
 # e2e Tests
 All tests need to cover all the endpoints, and all possible responses. They should be organized like the below example
 
-> ![TIP]
+> [!TIP]
 > describe for each endpoint should include - METHOD /route optionally a short description of the route
 > - it should contain the expected return, and the action,
 > - arrange in ascending statuscode i.e. 200, 201, 400, 401,404 etc
@@ -30,7 +30,7 @@ Tests required
 
 Anything already tested in e2e will not need to be tested here, e.g different responses (401, 403, etc)
 
->![NOTE]
+> [!NOTE]
 > In the service unit tests we use [prisma mock](https://www.prisma.io/docs/orm/prisma-client/testing/unit-testing#mocking-the-prisma-client)
 
 <Details>
@@ -243,7 +243,7 @@ describe("VoyagesService", () => {
 <br/>
 
 ### Nestjs unit tests videos
-> ![NOTE]
+> [!NOTE]
 > Both Marius and Anson have e2e tests video on NestJS which are worth looking at
 
 [NestJS Testing Tutorial | Unit and Integration Testing (Marius Espejo)](https://youtu.be/dXOfOgFFKuY)
