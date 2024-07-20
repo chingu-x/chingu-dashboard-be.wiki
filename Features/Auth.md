@@ -43,7 +43,7 @@
 A jwt token signed with a random string from the built-incrypto library + userId will be emailed to the user, the token will have an expiry of 1 hour, and will be single use
 
 Token Format:
-```json
+```
 {
   token: 'MFR_uJHRnHdK6sqq1IoXE6vwVFtxo2mFUzSYfI4Vc9nv6JKT6T5mKk-QLsM9kvKAheOaF1ZoToGJy8lT0rnaaA',
   userId: '7e1a8d44-fabe-4196-87ee-2a7ba4b85a29',
@@ -53,11 +53,12 @@ Token Format:
 }
 ```
 
-![](../images/auth-1.png)
+![auth-1](https://github.com/user-attachments/assets/e555e12d-eba5-4beb-8fe9-5d10704751b4)
+
 
 ## Refresh token
 
-![](../images/auth-2.png)
+![auth-2](https://github.com/user-attachments/assets/76e3392f-e91e-4c9a-8008-27dfc2858283)
 
 ## References
 [NestJS Recipes Passport](https://docs.nestjs.com/recipes/passport)
