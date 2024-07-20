@@ -155,4 +155,4 @@ Token Format:
 - we should make sure the jwt token is short lived
 - implement extra token validation for endpoints with strong security requirements (e.g. payment)
 
-`<Insert auth-3.png here>`
+![auth-3](https://github.com/user-attachments/assets/deb2d6e1-e65f-4613-bbfc-e8290a6ce1f9)
