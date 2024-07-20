@@ -1,4 +1,5 @@
-Welcome to the chingu-dashboard-be wiki!
+| :zap:        Welcome to the chingu-dashboard-be wiki!   |
+|-----------------------------------------|
 
 [Getting Started](Getting-Started)
 <br/>
