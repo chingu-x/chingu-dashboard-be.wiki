@@ -21,7 +21,7 @@
 ## Notes on username/password signup and reset process
 - we should avoid returning statuses which indicate whether the account exists in our database 
 - we have set up a cron job to automatically clean up verification tokens every 2 weeks
-- emails are sent by [MaliJet](../Mailjet.md)
+- emails are sent by [MaliJet](Mailjet.md)
 
 > [!NOTE]
 > edge case 1: user trying to sign up again with an unactivated email (from previous signup)
