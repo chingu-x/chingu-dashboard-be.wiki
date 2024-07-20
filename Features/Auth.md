@@ -71,6 +71,9 @@ Token Format:
 <br/>
 [Refresh Tokens Explained](https://www.youtube.com/watch?v=_vecyDnQJeo&ab_channel=WittCode)
 
+# OAuth
+Not Implemented, draft in confluence
+
 # Authorization
 
 ## Technologies Used
