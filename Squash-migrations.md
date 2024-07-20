@@ -2,13 +2,17 @@
 
 1. Backup your database. This step is critical. Don’t skip it.
 > [!TIP] 
->  You can run the following command in your terminal 
+>  You backup the db by using pgadmin or 
+>  run the following command in your terminal 
 > ```bash
 >  pg_dump {dbname} > backup.sql
 > ```
 > replace `dbname` with the name you called the database 
 
-2. Delete all contents in the “migrations” folder in your “prisma” directory.
+2. Delete all contents in the “migrations” folder in your “prisma” directory. 
+> [!TIP]
+> This includes the `migration_lock.toml` file as it will be generated on the creation of a new migration.
+
 3. Create a new empty directory in the “migrations” folder in your “prisma” directory called `000000000000_squashed_migrations`. Inside this, add a new empty `migration.sql`.
 4. Create a single migration that takes you:
   - from an empty database
