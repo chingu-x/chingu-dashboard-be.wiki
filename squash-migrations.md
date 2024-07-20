@@ -1,9 +1,13 @@
 # How to squash prisma migrations
 
 1. Backup your database. This step is critical. Don’t skip it.
- ```bash
-  pg_dump dbname > backup.sql
- ```
+> [!TIP] 
+>  You can run the following command in your terminal 
+> ```bash
+>  pg_dump {dbname} > backup.sql
+> ```
+> replace `dbname` with the name you called the database 
+
 2. Delete all contents in the “migrations” folder in your “prisma” directory.
 3. Create a new empty directory in the “migrations” folder in your “prisma” directory called `000000000000_squashed_migrations`. Inside this, add a new empty `migration.sql`.
 4. Create a single migration that takes you:
