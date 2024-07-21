@@ -27,9 +27,11 @@
 >  --to-schema-datamodel ./prisma/schema \
 > --script > ./prisma/migrations/000000000000_squashed_migrations/migration.sql
 >  ```
-5. Mark this migration as having been applied on production, to prevent it from being run there by using the migrate resolve command. In terminal on the root directory, run the following command:
+5. Mark this migration as having been applied on production and dev, to prevent it from being run there by using the migrate resolve command. In terminal on the root directory, run the following command:
 ```bash
 npx prisma migrate resolve \
 --applied 000000000000_squashed_migrations
 ```
+> [!TIP]
+> Remember to change `DATABASE_URL` variable in your local `.env` file to the appropriate remote database URL that can be found on clickup's `BE/Important Resources` page. 
 If you are running Docker, you can run this in a terminal there.
