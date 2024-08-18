@@ -22,7 +22,7 @@
 [Authentication](https://github.com/chingu-x/chingu-dashboard-be/wiki/Auth#authentication)
 <br/>
 [Authorisation](https://github.com/chingu-x/chingu-dashboard-be/wiki/Auth#authorization)
-OAuth
+<br/>
 [OAuth](https://github.com/chingu-x/chingu-dashboard-be/wiki/Auth#oauth)
 
 ### Forms
