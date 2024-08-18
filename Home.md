@@ -19,17 +19,19 @@
 [Squash Migrations](squash-migrations)
 
 ### Auth
-[Authentication](Features/Auth#authentication)
+[Authentication](https://github.com/chingu-x/chingu-dashboard-be/wiki/Auth#authentication)
 <br/>
-[Authorisation](Features/Auth#authorization)
+[Authorisation](https://github.com/chingu-x/chingu-dashboard-be/wiki/Auth#authorization)
+OAuth
+[OAuth](https://github.com/chingu-x/chingu-dashboard-be/wiki/Auth#oauth)
 
 ### Forms
-[Forms](Features/Forms)
+[Forms](https://github.com/chingu-x/chingu-dashboard-be/wiki/Forms)
 <br/>
-[Input Types](Features/Form-Input-Types)
+[Input Types](https://github.com/chingu-x/chingu-dashboard-be/wiki/Form-Input-Types)
 
 ### Email
-[Mailjet](Features/Mailjet)
+[Mailjet](https://github.com/chingu-x/chingu-dashboard-be/wiki/Mailjet)
 
 ### Notifications
 [Notifications](Features/Notifications)
