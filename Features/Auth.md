@@ -72,7 +72,11 @@ Token Format:
 [Refresh Tokens Explained](https://www.youtube.com/watch?v=_vecyDnQJeo&ab_channel=WittCode)
 
 # OAuth
-Not Implemented, draft in confluence
+when user login using an OAuth provider, we check if the user already has an account, if not create it with the email registered with the provider, set a password they would be able to reset to login with that email/password later on, otherwise they won't since they won't know the first password
+
+todo/uncertainties
+- oauth signup flow is still to be determined by the design team
+- we need to setup something to "merge account", there will be people signing up with different oauth providers and the own email, they won't be flagged as exist as they are different emails.
 
 # Authorization
 
