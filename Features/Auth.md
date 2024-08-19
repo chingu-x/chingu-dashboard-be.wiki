@@ -14,6 +14,8 @@
   - [x] logout
   - [x] reset password
 - [ ] Discord
+- [ ] Github
+- [ ] LinkedIn
 
 1. User logins with one of the above methods
 2. Server verifies and sets access and refresh tokens (http cookies)
@@ -74,7 +76,11 @@ Token Format:
 # OAuth
 when user login using an OAuth provider, we check if the user already has an account, if not create it with the email registered with the provider, set a password they would be able to reset to login with that email/password later on, otherwise they won't since they won't know the first password
 
-todo/uncertainties
+`provider/login` - start here, either create a new user or just return the user
+<br/>
+`provider/redirect` - redirects here, user details attached to `req` by passport in the `validate` method of the strategy, we use that to generate access and refresh token just like using username/password, everything will just work like credential login from here
+
+### todo/uncertainties
 - oauth signup flow is still to be determined by the design team
 - we need to setup something to "merge account", there will be people signing up with different oauth providers and the own email, they won't be flagged as exist as they are different emails.
 
