@@ -74,7 +74,7 @@ Token Format:
 [Refresh Tokens Explained](https://www.youtube.com/watch?v=_vecyDnQJeo&ab_channel=WittCode)
 
 # OAuth
-when user login using an OAuth provider, we check if the user already has an account, if not create it with the email registered with the provider, set a password they would be able to reset to login with that email/password later on, otherwise they won't since they won't know the first password
+when user login using an OAuth provider, we check if the user already has an account, if not create it with the email registered with the provider, set a password they would be able to reset to login with that email/password later on, otherwise they won't since they won't know the first password. If the email is in our database, we "merge" the accounts, i.e add a new oauth profile to an existing user account.
 
 `provider/login` - start here, either create a new user or just return the user
 <br/>
