@@ -7,7 +7,10 @@
 | 3                         | leo.rowe@outlook.com         | voyager            | "America/Los_Angeles"  | 2                                                                        |
 | 4                         | JosoMadar@dayrep.com         | voyager            | "Europe/Zagreb"        | 5                                                                        |
 | 5                         | dan@random.com               | voyager            | "America/Los_Angeles"  | 1                                                                        |
-| 6                         | not_in_voyage@example.com    | "America/New_York" |                        |                                                                          |
+| 6                         | not_in_voyage@example.com    |                    |  "America/New_York"    |        
+| 7                         | john@gmail.com               | voyager            |  "America/New_York"    | 52 |                              
+| 8                         | luis@gmail.com               | voyager            | "Spain/Madrid"         | 51 |
+ 
 
 ### Voyage Teams
 
@@ -24,6 +27,12 @@
 | 50       | "v50-tier3-team-30"        | 1, 2, 3, 4      |
 | 51       | "v51-tier1-team-1"         | 1, 2, 3, 5      |
 | 51       | "v51-tier3-team-30"        | 1, 2, 3, 4      |
+| 52       | "v52-tier1-team-1"         | 41, 42          |
+| 52       | "v52-tier1-team-2"         | 43, 44          |
+| 52       | "v52-tier2-team-2"         | 45, 46, 47      |
+| 52       | "v52-tier2-team-4"         | 48, 49, 50      |
+| 52       | "v52-tier3-team-3"         | 51, 52, 53, 54, 55, 56, 57, 58      |
+
 
 
 
