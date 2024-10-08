@@ -66,3 +66,6 @@ Now the env variables should type-safe and be used in the project
 
 ## Additional Resources
 * [Nestjs configuration Documentation](https://docs.nestjs.com/techniques/configuration)
+* [Nestjs-prisma docs](https://nestjs-prisma.dev/docs/installation/)
+* [Nestjs custom providers](https://docs.nestjs.com/fundamentals/custom-providers)
+* [NestJS Authentication with OAuth2.0: Configuration and Operations](https://dev.to/tugascript/nestjs-authentication-with-oauth20-configuration-and-operations-41k)
