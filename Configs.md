@@ -1,5 +1,5 @@
-# OAuth
-## Steps to add new Oauth providers
+## OAuth
+Steps to add new Oauth providers
 1. add oauth providers secrets to the `.env`
 2. goto `src\config\Oauth` folder
 3. add the oauth secrets types to the "OAuthConfig" interface in `oauthConfig.interface.ts`
