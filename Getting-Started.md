@@ -43,4 +43,4 @@ Setup following the [readme](https://github.com/chingu-x/chingu-dashboard-be/blo
 
 
 ## Learning Resources 
-[External Resources](External-Resources.md)
+[External Resources](https://github.com/chingu-x/chingu-dashboard-be/wiki/External-Resources)
