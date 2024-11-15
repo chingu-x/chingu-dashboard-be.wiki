@@ -48,26 +48,29 @@ Setup following the [readme](https://github.com/chingu-x/chingu-dashboard-be/blo
 [External Resources](https://github.com/chingu-x/chingu-dashboard-be/wiki/External-Resources)
 
 ## Git Workflow
-We develop on the `dev` branch and every few sprints, we will merge into `main` which is our production code, depending on the amount of changes
+We develop on the `dev` branch, and every few sprints, we will merge into `main` which is our production code, depending on the amount of changes
 
 1. Clone the repository (https://github.com/chingu-x/chingu-dashboard-be)
 
 2. Create a branch on the task you're working on <br/>
-We use the following branch naming convention - `type/task` and example would be `feature/solo-project-post-endpoint` or `chore/upgrade-nestjs`
+We use the following branch naming convention - `type/task`. For example, `feature/solo-project-post-endpoint` or `chore/upgrade-nestjs`
 
 3. Make, Stage, commit and push changes <br/>
-It's a good idea to frequently push your code to remote, e.g after each commit or after you finish the work for the day
+It's a good idea to frequently push your code to remote, e.g. after each commit or when you finish your work for the day.
 
 4. Update changelog
 
 5. Make a PR <br/>
-Make sure the branch has all the latest dev branch changes
+Ensure the branch has all the latest `dev` branch changes, by pulling `dev` and merge into your working branch
 
-6. Reuqest 2 reviewers <br/>
+6. Request 2 reviewers <br/>
 Please prioritize PR reviews over your current task(s)
 
-7. Address Feedback, and re-request review if needed
+7. Address Feedback and re-request review if needed
 
 
+## Changelog
+We keep a [change log](https://github.com/chingu-x/chingu-dashboard-be/blob/dev/CHANGELOG.md), latest changes should be added to the bottom of the `#unreleased` section, while releases are listed in descending order (with the latest release at the top)
 
+For more information, refer to https://keepachangelog.com/en/1.1.0/
 
