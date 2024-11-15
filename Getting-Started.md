@@ -16,6 +16,8 @@ Database hosting: [Railway](https://railway.app/)
 Hosting: [Railway](https://railway.app/)
 
 ## Database model 
+> [!NOTE]
+> These are not well maintained, best to look at the [schema files](https://github.com/chingu-x/chingu-dashboard-be/tree/dev/prisma/schema) 
 
 [dbdiagram.io](https://dbdiagram.io/d/Chingu-Dashboard-DB-6524abd5ffbf5169f05b944b)
 <br/>
