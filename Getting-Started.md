@@ -49,16 +49,23 @@ Setup following the [readme](https://github.com/chingu-x/chingu-dashboard-be/blo
 
 ## Git Workflow
 We develop on the `dev` branch and every few sprints, we will merge into `main` which is our production code, depending on the amount of changes
+
 1. Clone the repository (https://github.com/chingu-x/chingu-dashboard-be)
-2. Create a branch on the task you're working on 
+
+2. Create a branch on the task you're working on <br/>
 We use the following branch naming convention - `type/task` and example would be `feature/solo-project-post-endpoint` or `chore/upgrade-nestjs`
-3. Make, Stage, commit and push changes
+
+3. Make, Stage, commit and push changes <br/>
 It's a good idea to frequently push your code to remote, e.g after each commit or after you finish the work for the day
+
 4. Update changelog
-5. Make a PR
+
+5. Make a PR <br/>
 Make sure the branch has all the latest dev branch changes
-6. Reuqest 2 reviewers 
+
+6. Reuqest 2 reviewers <br/>
 Please prioritize PR reviews over your current task(s)
+
 7. Address Feedback, and re-request review if needed
 
 
