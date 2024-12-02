@@ -1,6 +1,9 @@
 > [!IMPORTANT]
 > Tests will need to be updated / added when you update/create a new endpoint
 
+> [!NOTE]
+> All new tests from 2 Dec 2024 will use the shared mock data (`global/mocks/mock-data.ts`), but if this file gets too big, we should split it. We will also update all the old tests as a low priority task.
+
 # e2e Tests
 All tests need to cover all the endpoints, and all possible responses. They should be organized like the below example
 
