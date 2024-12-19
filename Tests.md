@@ -263,6 +263,7 @@ https://github.com/prisma/prisma/discussions/22865
 https://stackoverflow.com/questions/73007221/how-to-unit-test-a-transaction-wrapped-function-in-prisma
 
 ### Miscellaneous
+[Jest-extended matchers](https://jest-extended.jestcommunity.dev/docs/matchers)<br/>
 [NestJS - Unit and E2E Testing](https://cevo.com.au/post/nestjs-unit-and-e2e-testing/)
 <br/>
 [Build Complete REST API Feature with Nest JS (Using Prisma and Postgresql) from Scratch - Beginner-friendly - PART 5](https://dev.to/alfism1/build-complete-rest-api-feature-with-nest-js-using-prisma-and-postgresql-from-scratch-beginner-friendly-part-5-1ggd)
