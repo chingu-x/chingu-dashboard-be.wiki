@@ -57,8 +57,9 @@ We use the following branch naming convention - `type/task`. For example, `featu
 
 3. Make, Stage, commit and push changes <br/>
 It's a good idea to frequently push your code to remote, e.g. after each commit or when you finish your work for the day.
+See #ConventionalCommit and #SquashCommit
 
-4. Update changelog
+4. Update changelog (see [#Changelog](https://github.com/chingu-x/chingu-dashboard-be/wiki/Getting-Started/_edit#changelog))
 
 5. Make a PR <br/>
 Ensure the branch has all the latest `dev` branch changes, by pulling `dev` and merge into your working branch
@@ -77,3 +78,15 @@ We keep a [change log](https://github.com/chingu-x/chingu-dashboard-be/blob/dev/
 
 For more information, refer to https://keepachangelog.com/en/1.1.0/
 
+## Squash Commits and Conventional Commits
+As suggested by [release please](https://github.com/googleapis/release-please?tab=readme-ov-file#linear-git-commit-history-use-squash-merge), we use squash commit following the [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) standard
+
+```
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)]
+```
+
+Breacking changes will be denoted by appending `!` after the `type/scope`
