@@ -69,7 +69,10 @@ Please prioritize PR reviews over your current task(s)
 7. Address Feedback and re-request review if needed
 
 
-## Changelog
+## Changelog 
+> [!IMPORTANT]
+> With the addition of release please github actions, there will be no need to manually keep a changelog, but we will keep updating the changelog manually during the transition period, until we're happy with the release please generated changelog entries
+
 We keep a [change log](https://github.com/chingu-x/chingu-dashboard-be/blob/dev/CHANGELOG.md), latest changes should be added to the bottom of the `#unreleased` section, while releases are listed in descending order (with the latest release at the top)
 
 For more information, refer to https://keepachangelog.com/en/1.1.0/
