@@ -82,3 +82,4 @@ sprint 2 ends
 [Date.prototype.toISOString() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString)
 <br />
 [JavaScript Date Tutorial: Get the Timezone Right!](https://www.fullstackfoundations.com/blog/javascript-dates)
+[TImezone names (IANA)](https://data.iana.org/time-zones/tzdb-2021a/zone1970.tab)
