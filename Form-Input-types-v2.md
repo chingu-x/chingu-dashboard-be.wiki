@@ -57,12 +57,18 @@ The parseConfig for this would look like:
 ```javascript
 ...
 parseConfig: {
-labels: ["yes", "no"]
+yes: "Yes",
+no: "No"
 }
 ```
+
 > [!IMPORTANT]
-> Note that in the parseConfig labels array,the first label (index 0) indicates a true value, and the second label (index 1) indicates a false value. The frontend will use these labels to display the appropriate options to users.
-> This format allows for flexible boolean labels while maintaining consistent true/false mapping in the backend.
+> Note that in the parseConfig object:
+> - The `yes` property defines the display text for the true value
+> - The `no` property defines the display text for the false value
+> - The template labels (`{{yes,no}}`) must match the parseConfig property names
+> 
+> This format allows you to customize how boolean choices are displayed to users while maintaining consistent true/false mapping in the backend.
 
 ![input-8](https://github.com/user-attachments/assets/82c37536-40ea-4f6e-a426-7b16a335a426)
 
