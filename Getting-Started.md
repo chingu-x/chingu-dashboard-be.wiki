@@ -59,24 +59,15 @@ We use the following branch naming convention - `type/task`. For example, `featu
 It's a good idea to frequently push your code to remote, e.g. after each commit or when you finish your work for the day.
 See [#ConventionalCommit and #SquashCommit](https://github.com/chingu-x/chingu-dashboard-be/wiki/Getting-Started#squash-commits-and-conventional-commits)
 
-4. Update changelog (see [#Changelog](https://github.com/chingu-x/chingu-dashboard-be/wiki/Getting-Started/_edit#changelog))
-
-5. Make a PR <br/>
+4. Make a PR <br/>
 Ensure the branch has all the latest `dev` branch changes, by pulling `dev` and merge into your working branch
 
-6. Request 2 reviewers <br/>
+5. Request 2 reviewers <br/>
 Please prioritize PR reviews over your current task(s)
 
-7. Address Feedback and re-request review if needed
+6. Address Feedback and re-request review if needed
 
-
-## Changelog 
-> [!IMPORTANT]
-> With the addition of release please github actions, there will be no need to manually keep a changelog, but we will keep updating the changelog manually during the transition period, until we're happy with the release please generated changelog entries
-
-We keep a [change log](https://github.com/chingu-x/chingu-dashboard-be/blob/dev/CHANGELOG.md), latest changes should be added to the bottom of the `#unreleased` section, while releases are listed in descending order (with the latest release at the top)
-
-For more information, refer to https://keepachangelog.com/en/1.1.0/
+7. Squash and Merge commit on github with a valid conventional commit message. This will allow release please to properly populate the changelog and set release version.
 
 ## Squash Commits and Conventional Commits
 As suggested by [release please](https://github.com/googleapis/release-please?tab=readme-ov-file#linear-git-commit-history-use-squash-merge), we use [squash commit](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges) following the [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) standard
