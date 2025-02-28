@@ -1,3 +1,5 @@
+This document describes the various form input types available in the Chingu Dashboard and how to use them.
+
 ## input types 
 ### text
 Multi-line text input
