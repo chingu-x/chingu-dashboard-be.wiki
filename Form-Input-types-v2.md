@@ -117,6 +117,18 @@ Display-only text with no input
 
 ![image](https://github.com/user-attachments/assets/fb812610-c961-4a5b-ac2e-f837e1530ef3)
 
+### dropdown
+![image](https://github.com/user-attachments/assets/5d1a630e-380f-49cd-ad51-b557b7770e4e)
+
+### dropdownCountryCode
+This is a special type of dropdown, where choices do not come from the database. For country codes, they will come from the `ISO-3166-1 package`, populated by the frontend. The frontend will then send the selection to the backend as a "text". We will be able to use the same package to decode the country codes for display, search or sort.
+
+![image](https://github.com/user-attachments/assets/34b3a0ea-df64-4b02-b675-a0200e867cd6)
+
+### dropdownTimezone
+This is similar to dropdown country, package used is [placeholder]
+
+
 ## Parse Options
 
 The system supports parsing options in both question text and option choice text. Parse options are specified using double curly braces `{{ }}` and can be used to add special functionality.
