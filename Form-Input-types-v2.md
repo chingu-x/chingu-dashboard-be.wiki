@@ -1,5 +1,7 @@
 This document describes the various form input types available in the Chingu Dashboard and how to use them.
 
+Input types are defined here https://github.com/chingu-x/chingu-dashboard-be/blob/dev/prisma/seed/data/input-types.ts
+
 ## input types 
 ### text
 Multi-line text input
@@ -105,11 +107,15 @@ optionChoices: [1,2,3,4,5,6,7,8,9,10]
 
 ![input-9](https://github.com/user-attachments/assets/513de25b-9611-47b3-b145-44d963facfc6)
 
-### no-input-image
+### noInputImage
 Display-only image with no input
 
-### no-input-text
+![image](https://github.com/user-attachments/assets/50228941-94ee-47f8-ad40-32a131c7e476)
+
+### noInputText
 Display-only text with no input
+
+![image](https://github.com/user-attachments/assets/fb812610-c961-4a5b-ac2e-f837e1530ef3)
 
 ## Parse Options
 
