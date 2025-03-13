@@ -126,7 +126,7 @@ This is a special type of dropdown, where choices do not come from the database.
 ![image](https://github.com/user-attachments/assets/34b3a0ea-df64-4b02-b675-a0200e867cd6)
 
 ### dropdownTimezone
-This is similar to dropdown country, package used is [placeholder]
+This is similar to dropdown country, package used is `date-fns-tz`
 
 
 ## Parse Options
