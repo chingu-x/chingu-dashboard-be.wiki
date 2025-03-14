@@ -2,12 +2,26 @@ This document describes the various form input types available in the Chingu Das
 
 Input types are defined here https://github.com/chingu-x/chingu-dashboard-be/blob/dev/prisma/seed/data/input-types.ts
 
+## Parse Configs
+
+The `parseConfig` field in the database stores information on how questions and inputs should be rendered in the frontend. It is located in the question and option choices tables.
+
+
 ## input types 
 ### text
 Multi-line text input
 default (textArea)
 
 ![input-1](https://github.com/user-attachments/assets/2281a806-9ab0-4689-951a-c89791cffc0e)
+
+To add an icon to a text input, `parseConfig` would contain:
+
+```json
+{
+  "icon": "iconName"
+}
+```
+[find an image]
 
 ### shortText
 one line text
@@ -83,18 +97,20 @@ no: "No"
 ![input-8](https://github.com/user-attachments/assets/82c37536-40ea-4f6e-a426-7b16a335a426)
 
 ### scale
-Scale text will be stored in the question in `{{1,10}}` brackets.
+
 Scale questions use parseConfig and optionGroup to create a numeric rating system with labeled endpoints. The question format combines scale labels within template brackets:
 
-`{{Not Likely,Extremely Likely}}On a scale of 0-10, how likely are you to suggest Chingu to a friend or colleague?`
+`On a scale of 0-10, how likely are you to suggest Chingu to a friend or colleague?`
 
 The configuration includes:
-```javascript
-...
-parseConfig: {
-min: "Not Likely",
-max: "Extremely Likely"
+
+```json
+{
+  "min": "Not Likely",
+  "max": "Extremely Likely"
 }
+```
+```js
 optionGroup: {
 name: "chingu-scale",
 optionChoices: [1,2,3,4,5,6,7,8,9,10]
@@ -129,31 +145,30 @@ This is a special type of dropdown, where choices do not come from the database.
 This is similar to dropdown country, package used is `date-fns-tz`
 
 
-## Parse Options
 
-The system supports parsing options in both question text and option choice text. Parse options are specified using double curly braces `{{ }}` and can be used to add special functionality.
 
-### Question Parse Options
+#### Icons for Options
 
-Parse options can be included in the question text and/or stored in the `parseConfig` field of the Question model.
+To add an icon to an option:
 
-#### Icons for Text Inputs
-
-To add an icon to a text input:
-
-```
-{{icon: iconName}} What is your question?
-```
+[ find an image ]
 
 The `parseConfig` would contain:
 
 ```json
 {
-  "icon": "iconName"
+  "icon": "checkIcon"
 }
 ```
 
-#### Role-based Visibility for Questions
+
+
+
+## Future updates 
+
+add to the above after they are implemented
+
+#### Role-based Visibility for Questions (might not need this)
 
 To hide a question for specific roles:
 
@@ -180,43 +195,6 @@ The `parseConfig` would contain:
 ```json
 {
   "applicableForRoles": [3, 4]
-}
-```
-
-#### Scale Labels
-
-For scale inputs, you can specify the min and max labels:
-
-```
-{{Not Likely,Extremely Likely}} How likely are you to recommend us?
-```
-
-The `parseConfig` would contain:
-
-```json
-{
-  "min": "Not Likely",
-  "max": "Extremely Likely"
-}
-```
-
-### Option Choice Parse Options
-
-Parse options can be included in the option choice text and/or stored in the `parseConfig` field of the OptionChoice model.
-
-#### Icons for Options
-
-To add an icon to an option:
-
-```
-{{icon: checkIcon}} Yes
-```
-
-The `parseConfig` would contain:
-
-```json
-{
-  "icon": "checkIcon"
 }
 ```
 
