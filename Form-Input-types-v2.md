@@ -2,13 +2,13 @@ This document describes the various form input types available in the Chingu Das
 
 Input types are defined here https://github.com/chingu-x/chingu-dashboard-be/blob/dev/prisma/seed/data/input-types.ts
 
-## Parse Configs
+# Parse Configs
 
 The `parseConfig` field in the database stores information on how questions and inputs should be rendered in the frontend. It is located in the question and option choices tables.
 
+# Input Types 
 
-## input types 
-### text
+<h2 style="color:#545eba">text</h2>
 Multi-line text input
 default (textArea)
 
