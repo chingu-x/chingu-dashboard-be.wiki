@@ -8,7 +8,7 @@ The `parseConfig` field in the database stores information on how questions and 
 
 # Input Types 
 
-<h2 style="color:#545eba">text</h2>
+## text
 Multi-line text input
 default (textArea)
 
@@ -23,15 +23,15 @@ To add an icon to a text input, `parseConfig` would contain:
 ```
 [find an image]
 
-### shortText
+## shortText
 one line text
 
-### url
+## url
 URL input with validation
 
 ![input-2](https://github.com/user-attachments/assets/1c30c20b-f2a3-455a-973c-acd145a545af)
 
-### radio
+## radio
 Single-choice radio button selection
 
 ![input-3](https://github.com/user-attachments/assets/74ab0eb0-dcf7-41d1-930a-0f157372f15b)
@@ -51,26 +51,26 @@ When the input type is `radio`, the frontend can use the parseConfig to replace 
 
 ![input-4](https://github.com/user-attachments/assets/b8eb2071-5b2e-4ea4-be10-0ab7d7dbc630)
 
-### radioGroup
+## radioGroup
 Group of radio buttons
 “radio group” is a group of questions (subQuestions in the database), they all have the same choices, and the same question ( question is saved in the “parent” question)
 
 ![input-5](https://github.com/user-attachments/assets/b4860e07-e58c-4e0a-ba33-62d3a866b3cc)
 
-### checkbox
+## checkbox
 users Multiple-choice checkbox selection 
 
 ![input-6](https://github.com/user-attachments/assets/eb71f488-9b29-4304-9512-4c5bcae94979)
 
-### teamMembersCheckbox
+## teamMembersCheckbox
 checkboxes with team member, frontend to render the choices, and send selected as text back to the backend, e.g. `Jane, Jackson`
 
 ![input-7](https://github.com/user-attachments/assets/3fcfbd9f-d19e-4edb-856d-59b253187f83)
 
-### number
+## number
 Numeric input
 
-### boolean
+## boolean
 This could be a “yes/no”, “true/false” etc question. Each boolean question uses parseConfig to define the labels and their corresponding values.
 
 The question is formatted with choice labels in a template string, followed by the question text:
@@ -96,7 +96,7 @@ no: "No"
 
 ![input-8](https://github.com/user-attachments/assets/82c37536-40ea-4f6e-a426-7b16a335a426)
 
-### scale
+## scale
 
 Scale questions use parseConfig and optionGroup to create a numeric rating system with labeled endpoints. The question format combines scale labels within template brackets:
 
@@ -123,31 +123,31 @@ optionChoices: [1,2,3,4,5,6,7,8,9,10]
 
 ![input-9](https://github.com/user-attachments/assets/513de25b-9611-47b3-b145-44d963facfc6)
 
-### noInputImage
+## noInputImage
 Display-only image with no input
 
 ![image](https://github.com/user-attachments/assets/50228941-94ee-47f8-ad40-32a131c7e476)
 
-### noInputText
+## noInputText
 Display-only text with no input
 
 ![image](https://github.com/user-attachments/assets/fb812610-c961-4a5b-ac2e-f837e1530ef3)
 
-### dropdown
+## dropdown
 ![image](https://github.com/user-attachments/assets/5d1a630e-380f-49cd-ad51-b557b7770e4e)
 
-### dropdownCountryCode
+## dropdownCountryCode
 This is a special type of dropdown, where choices do not come from the database. For country codes, they will come from the `ISO-3166-1 package`, populated by the frontend. The frontend will then send the selection to the backend as a "text". We will be able to use the same package to decode the country codes for display, search or sort.
 
 ![image](https://github.com/user-attachments/assets/34b3a0ea-df64-4b02-b675-a0200e867cd6)
 
-### dropdownTimezone
+## dropdownTimezone
 This is similar to dropdown country, package used is `date-fns-tz`
 
 
 
 
-#### Icons for Options
+# Icons for Options
 
 To add an icon to an option:
 
@@ -164,7 +164,7 @@ The `parseConfig` would contain:
 
 
 
-## Future updates 
+# Future updates 
 
 add to the above after they are implemented
 
