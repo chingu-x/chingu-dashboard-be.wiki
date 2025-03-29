@@ -1,4 +1,4 @@
-All times are stored in the database in UTC +0. In Prisma,  DateTime is mapped to timestamp(3) by default for a PostgreSQL database. DateTime is in ISO8601 format,
+All times are stored in the database in UTC +0. In Prisma,  DateTime is mapped to timestamp(3) by default for a PostgreSQL database. DateTime is in ISO8601 format. Package used is `date-fns-tz` in the frontend. See [#input/dropdownTimezone](https://github.com/chingu-x/chingu-dashboard-be/wiki/Form-Input-types-v2#dropdowntimezone) for more information.
 
 `YYYY-MM-DDTHH:mm:ss.sssZ`
 
