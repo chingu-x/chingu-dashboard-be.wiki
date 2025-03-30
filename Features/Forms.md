@@ -55,6 +55,36 @@ Table "SoloProject" [headercolor: #EB801B] {
 ```
 </Details>
 
+For multi-select inputs like checkboxes, responses will be like 
+
+```json
+{
+   "questionId": 48,
+   "optionChoiceId": 77
+},
+{
+   "questionId": 48,
+   "optionChoiceId": 79
+},
+```
+
+Responses are typed here in [/src/global/dtos/FormResponse.dto.ts](https://github.com/chingu-x/chingu-dashboard-be/blob/dev/src/global/dtos/FormResponse.dto.ts)
+
+Responses structure is validated using the `FormInputValidationPipe` like so
+
+```ts
+async submitVoyageProject(
+    @Request() req: CustomRequest,
+    @Body(new FormInputValidationPipe())
+    createVoyageProjectSubmission: CreateVoyageProjectSubmissionDto,
+) {
+    return this.voyagesService.submitVoyageProject(
+        req,
+        createVoyageProjectSubmission,
+    );
+}
+```
+
 Sprints meeting forms, Voyage Application, and pair programming are also implemented in a similar way.
 
 ## Todo
